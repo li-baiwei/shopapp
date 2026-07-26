@@ -1,0 +1,28 @@
+# === Backend (Spring Boot) ===
+backend/target/
+backend/.idea/
+backend/*.iml
+backend/*.iws
+backend/*.ipr
+backend/.mvn/
+backend/mvnw
+backend/mvnw.cmd
+
+# === Frontend (UniApp) ===
+frontend/node_modules/
+frontend/unpackage/
+frontend/.hbuilderx/
+frontend/.idea/
+
+# === OS ===
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# === IDE ===
+*.swp
+*.swo
+*~
+
+# === Logs ===
+*.log
